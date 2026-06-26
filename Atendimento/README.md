@@ -1,5 +1,7 @@
 # 📊 Dashboard de Análise de Satisfação — Customer Experience (CX)
 
+> 🔗 **[Acessar Dashboard Interativo na Web (Publicado)](https://app.powerbi.com/view?r=eyJrIjoiMjQyZWM4YWEtNmJlMC00NjRmLTk0ODAtZDEzMDlkZjQyYmJkIiwidCI6ImFkYWEwYTI5LThlNGEtNDIxNi04YWM4LTE4N2IxNjA4YzJlMSIsImMiOjR9)**
+
 Este repositório contém o projeto de Business Intelligence desenvolvido no Power BI para monitoramento, análise e otimização do atendimento ao cliente. 
 
 O painel centraliza métricas de satisfação, eficiência operacional e performance da equipe de suporte, fornecendo dados acionáveis que suportam tomadas de decisão estratégicas e impulsionam a melhoria contínua dos processos da empresa.

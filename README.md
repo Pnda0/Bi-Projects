@@ -15,7 +15,7 @@ Atualmente, o portfólio está organizado com os seguintes projetos de destaque:
 * **Destaque de Negócio:** Criação de um modelo confiável de notas que fundamentou uma dinâmica de gamificação da empresa (onde o atendente com a maior nota mensal ganha um dia de folga).
 * **Fontes de Dados:** Integração do SharePoint (planilhas Excel extraídas do Blip) com Google Sheets (notas e fotos dos atendentes).
 * **Tecnologias:** ETL em Power Query, Relacionamentos em Star Schema, Medidas Avançadas em DAX (Rankings dinâmicos, TMA e CSAT) e imagens dinâmicas.
-* **[👉 Clique aqui para ler a documentação completa deste projeto](./Atendimento/README.md)**
+* **[🔗 Acessar Dashboard Interativo na Web](https://link-para-o-seu-dashboard-publicado.com)** | **[📖 Ver Documentação Completa](./Atendimento/README.md)**
 
 *(Novos projetos de áreas como Finanças, Vendas e Operações serão adicionados neste portfólio em breve).*
 
